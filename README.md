@@ -1,2 +1,7 @@
-# demo-letty-propiedades
-Demo web para Letty Propiedades — diseñada por eterlab.
+# Letty Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
